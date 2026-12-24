@@ -1,0 +1,5 @@
+name: 'Event Portal Core'
+type: module
+description: 'Core services for the Event Portal.'
+package: Custom
+core_version_requirement: ^10

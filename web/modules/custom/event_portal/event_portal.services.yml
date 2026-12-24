@@ -1,0 +1,3 @@
+services:
+  event_portal.date_validator:
+    class: Drupal\event_portal\Service\EventDateValidator
