@@ -1,0 +1,7 @@
+event_notifier.notify_upcoming:
+  path: '/api/events/notify-upcoming'
+  defaults:
+    _controller: '\Drupal\event_notifier\Controller\EventNotifierController::notify'
+    _title: 'Notify Upcoming Events'
+  requirements:
+    _access: 'TRUE'
