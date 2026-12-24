@@ -1,0 +1,7 @@
+name: 'Event Notifier'
+type: module
+description: 'Sends notifications for upcoming events.'
+package: Custom
+core_version_requirement: ^10
+dependencies:
+  - drupal:node

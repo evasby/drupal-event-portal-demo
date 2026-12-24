@@ -1,0 +1,4 @@
+services:
+  event_notifier.notifier:
+    class: Drupal\event_notifier\Service\EventNotifier
+    arguments: ['@entity_type.manager']
