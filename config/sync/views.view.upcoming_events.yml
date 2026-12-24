@@ -2,13 +2,14 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.storage.node.field_event_priority
     - node.type.event
   module:
     - node
 id: upcoming_events
 label: 'Upcoming Events'
 module: views
-description: 'Lists published upcoming events.'
+description: 'Lists published upcoming events sorted by priority.'
 base_table: node_field_data
 display:
   default:
@@ -30,6 +31,11 @@ display:
           value:
             event: event
       sorts:
+        field_event_priority_value:
+          id: field_event_priority_value
+          table: node__field_event_priority
+          field: field_event_priority_value
+          order: DESC
         created:
           id: created
           table: node_field_data

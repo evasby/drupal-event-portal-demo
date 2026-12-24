@@ -1,7 +1,7 @@
 langcode: en
 uuid: 11111111-1111-4111-8111-111111111111
-name: 'Event Portal'
-mail: 'noreply@event-portal.example.com'
+name: 'Local Dev Site'
+mail: 'dev@localhost'
 slogan: 'Company Events Hub'
 page:
   403: ''
